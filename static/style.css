@@ -1,0 +1,202 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f1f2f6;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* Container for centering  */
+.main-container {
+    background-color: #fff;
+    padding: 3rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+    width: 650px;
+    max-width: 90%;
+    text-align: center;
+}
+
+/*  Header Section  */
+header h1 {
+    font-size: 2.2rem;
+    color: #1a73e8; 
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+}
+
+header p {
+    font-size: 1rem;
+    color: #6a6a6a;
+    margin-top: 0;
+    margin-bottom: 2.5rem;
+}
+
+/*  Notification area styling  */
+.notification {
+    margin-bottom: 2rem;
+    padding: 1rem;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.notification.error {
+    background-color: #fce4e4;
+    border: 1px solid #f9b9b9;
+    color: #d93025; 
+}
+
+/*  Card Styles  */
+.card {
+    background: #fafafa;
+    border: 1px solid #e0e0e0;
+    padding: 2rem;
+    border-radius: 15px;
+    margin-bottom: 2rem;
+    text-align: left;
+}
+
+.card h2, .card h3 {
+    margin-top: 0;
+    color: #3c4043;
+    text-align: center;
+}
+
+/*  Forms Styling  */
+.form-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+label {
+    font-weight: bold;
+    color: #4c4c4c;
+}
+
+input[type="text"], input[type="number"] {
+    width: 60%;
+    padding: 0.8rem;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+}
+
+input:focus {
+    border-color: #1a73e8;
+    outline: none;
+}
+
+/*  Buttons Styling  */
+.primary-button {
+    background-color: #1a73e8;
+    color: white;
+    border: none;
+    padding: 1rem 2rem;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border-radius: 10px;
+    width: 100%;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: background-color 0.2s;
+}
+
+.primary-button:hover {
+    background-color: #185abc;
+}
+
+.danger-button {
+    display: inline-block;
+    background-color: transparent;
+    color: #d93025;
+    border: 2px solid #d93025;
+    padding: 0.7rem 1.5rem;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+    text-transform: uppercase;
+}
+
+.danger-button:hover {
+    background-color: #d93025;
+    color: white;
+}
+
+/*  Info Card (Price Pills)  */
+.predefined-prices {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+}
+
+.price-pill {
+    background-color: #e8f0fe;
+    color: #1a73e8;
+    padding: 0.4rem 1rem;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+/*  Portfolio Table Styling */
+.portfolio-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 2rem;
+}
+
+.portfolio-table th, .portfolio-table td {
+    padding: 1rem;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+.portfolio-table th {
+    background-color: #f8f9fa;
+    color: #4c4c4c;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+}
+
+.portfolio-table td {
+    color: #333;
+}
+
+
+/* Display requirement */
+.total-banner {
+    margin-top: 2rem;
+    background-color: #e8f0fe;
+    padding: 2rem;
+    font-size: 1.8rem;
+    font-weight: 300;
+    border-radius: 10px;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.total-banner strong {
+    font-weight: bold;
+    color: #1a73e8; 
+}
+
+/*  Miscellaneous Styling*/
+.actions {
+    text-align: right;
+}
+
+.empty-state {
+    color: #8a8a8a;
+    font-style: italic;
+    text-align: center;
+}
